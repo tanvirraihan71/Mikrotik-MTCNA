@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="Mikrotik OSPF SINGLE AREA" version="1" scripttimeout="300" password="" author="1" countdown="60" darkmode="" mode3d="" nogrid="" joinable="1" joinable_emails="1" openable="1" openable_emails="1" editable="1" editable_emails="1" multi_config_active="">
+  <topology>
+    <nodes>
+      <node id="1" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-chr-7.24.7" left="618" name="R2" top="432" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="68ec672b-a8e7-4909-9c0b-2db7e5af5320" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="1" name="eth2" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="2" name="eth3" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="3" name="eth4" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="2" type="qemu" template="mikrotik" config="0" config_script="config_mikrotik.py" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="mikrotik-chr-7.24.7" left="966" name="R1" top="435" size="0" console="telnet" ethernet="4" nvram="1024" ram="256" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="d76022c1-861d-4494-b88f-26b9cde36478" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="e1000" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="eth1" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="1" name="eth2" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="2" name="eth3" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="3" name="eth4" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="3" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="525" name="VPC" top="579" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="4" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="633" name="VPC" top="585" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="5" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="936" name="VPC" top="582" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="6" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="1032" name="VPC" top="585" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="2" type="bridge" name="Mikrotikiface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="3" type="bridge" name="Mikrotikiface_2" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="4" type="bridge" name="VPCiface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="5" type="bridge" name="VPCiface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="6" type="bridge" name="VPCiface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="1" type="pnet1" name="Net" left="807" top="258" visibility="1" icon="cloud.png" size=""/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="2" name="txt 2" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MTc5Njk4OTIyOTkzODI5MiUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMiUyMGRhdGEtcGF0aCUzRCUyMiUyMiUwQSUyMCUyMCUyMCUyMCUyMCUyMCUyMCUyMCUyMCUyMCUyMCUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0FhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0FibG9jayUzQiUyMHRvcCUzQTcyMi45ODg1ODY0MjU3ODEycHglM0IlMjBsZWZ0JTNBNTYwcHglM0IlMjB3aWR0aCUzQTMwMHB4JTNCJTIwaGVpZ2h0JTNBMTAwcHglM0IlMjBjdXJzb3IlM0Ftb3ZlJTNCJTIwei1pbmRleCUzQTEwMDElMjIlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="3" name="txt 3" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MyUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjIlMjBkYXRhLXBhdGglM0QlMjIzJTIyJTIwc3R5bGUlM0QlMjJwb3NpdGlvbiUzQSUyMGFic29sdXRlJTNCJTIwZGlzcGxheSUzQSUyMGJsb2NrJTNCJTIwdG9wJTNBJTIwODkuOTkxNXB4JTNCJTIwbGVmdCUzQSUyMDU1Ny45OTdweCUzQiUyMHdpZHRoJTNBJTIwNjU4Ljk5MXB4JTNCJTIwaGVpZ2h0JTNBJTIwMTc1Ljk5NHB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlMjZuYnNwJTNCJTNDJTJGcCUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFJTI2bmJzcCUzQiUzQyUyRnAlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUyNm5ic3AlM0IlM0MlMkZwJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlM0NzcGFuJTIwc3R5bGUlM0QlMjJmb250LXNpemUlM0EyMHB4JTNCJTIyJTNFJTNDc3Ryb25nJTNFVGFudmlyc3RlY2hsYWIlM0MlMkZzdHJvbmclM0UlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFJTNDc3BhbiUyMHN0eWxlJTNEJTIyZm9udC1zaXplJTNBMjBweCUzQiUyMiUzRSUzQ3N0cm9uZyUzRU1Ja3JvdGlrJTIwT1NQRiUyMENvbmZpZ3VyYXRpb24lMjB3aXRoJTIwJTI2bmJzcCUzQlJvdXRlciUyME9TLTclMjAoU2luZ2xlJTIwQXJlYSklMjB3aXRoJTIwbWQ1JTIwQXV0aGVudGljYXRpb24uJTNDJTJGc3Ryb25nJTNFJTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+    </textobjects>
+  </objects>
+</lab>
